@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12355B"/>
+      <stop offset="100%" stop-color="#1D5B94"/>
+    </linearGradient>
+    <pattern id="motif" width="48" height="48" patternUnits="userSpaceOnUse">
+      <polygon points="0,24 24,0 48,24 24,48" fill="#FF7A59" fill-opacity="0.22"/>
+      <circle cx="24" cy="24" r="5" fill="#FFF9F4" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#motif)"/>
+  <rect x="48" y="156" width="304" height="88" rx="16" fill="#FFFFFF" fill-opacity="0.94"/>
+  <text x="200" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="22" fill="#12355B">KRIYA BANUA</text>
+  <text x="200" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="13" fill="#C2410C">Kerajinan Lokal Kalimantan Selatan</text>
+</svg>
